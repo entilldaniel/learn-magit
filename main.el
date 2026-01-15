@@ -19,5 +19,14 @@
 				  (decode-time (current-time))
 				  `(nil nil nil ,days nil nil nil nil nil ))))))
 
+(defun insert-name ()
+  "Insert my full name."
+  (interactive)
+  (insert "Daniel Enrique Figueroa Olivares"))
+
+(defun list-hobbies ()
+  "Return a list of my hobbies."
+  '(programming emacs leather-work gym reading))
+
 (provide 'magit-learn)
 ;;; main.el ends here.
