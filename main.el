@@ -1,4 +1,4 @@
-;;; magit-test --- A testing package for me to learn magit -*- lexical-binding: t -*-
+;;; magit-learn --- A testing package for me to learn magit -*- lexical-binding: t -*-
 ;;; Commentary:
 ;;; Author:  Daniel Figueroa
 ;;; Code:
